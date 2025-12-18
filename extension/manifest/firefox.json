@@ -1,0 +1,15 @@
+{
+  "background": {
+    "scripts": [
+      "lib/config.js",
+      "background/index.js"
+    ],
+    "type": "module"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "clipit@linkshrink.extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}

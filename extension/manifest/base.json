@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Clipit - Shorten Link & Copy",
+  "version": "1.0.0",
+  "description": "Right-click a link to shorten it and copy to clipboard.",
+  "permissions": [
+    "contextMenus",
+    "clipboardWrite",
+    "notifications"
+  ],
+  "host_permissions": [],
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Shorten Link & Copy"
+  }
+}

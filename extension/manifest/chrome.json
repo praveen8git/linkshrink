@@ -1,0 +1,9 @@
+{
+  "permissions": [
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background/index.js",
+    "type": "module"
+  }
+}

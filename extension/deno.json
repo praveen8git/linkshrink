@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "lib": [
+            "deno.ns",
+            "dom"
+        ],
+        "strict": true
+    },
+    "imports": {
+        "std/": "https://deno.land/std@0.224.0/"
+    },
+    "tasks": {
+        "build:chrome:local": "deno run --allow-read --allow-write scripts/build-extension.ts chrome local",
+        "build:firefox:local": "deno run --allow-read --allow-write scripts/build-extension.ts firefox local",
+        "build:all:local": "deno run --allow-read --allow-write scripts/build-extension.ts all local",
+
+        "build:chrome:prod": "deno run --allow-read --allow-write scripts/build-extension.ts chrome prod",
+        "build:firefox:prod": "deno run --allow-read --allow-write scripts/build-extension.ts firefox prod",
+        "build:all:prod": "deno run --allow-read --allow-write scripts/build-extension.ts all prod",
+
+        "dev": "deno task build:all:local",
+        "release": "deno task build:all:prod"
+    }
+}
